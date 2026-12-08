@@ -1,4 +1,4 @@
-"""Week rollover: carry, shelve, most-recent-only, improvement questions (ARCHITECTURE 4).
+"""Week rollover: carry, shelve, most-recent-only, improvement questions.
 
 `plan_rollover` is pure, so the scheduler can plan a rollover and act on its result in the
 same pass. `apply_rollover` writes the plan. Nothing here ever deletes a blog or a draft.

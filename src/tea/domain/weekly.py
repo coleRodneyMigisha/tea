@@ -1,4 +1,4 @@
-"""The weekly blog: focus, pick mode, packet preparation and regenerate (SPEC 4).
+"""The weekly blog: focus, pick mode, packet preparation and regenerate.
 
 The scheduler decides *when*; these functions do the work and keep the database consistent.
 """
@@ -16,7 +16,7 @@ from tea.settings import Settings
 # Owner decision (M5): weekly posts may use the owner's files and web research.
 WEEKLY_SOURCES = ("own_documents", "web")
 WEEKLY_KINDS = ("weekly", "weekly_pick")
-CATCH_UP = timedelta(days=7)  # SPEC 4.3: prepared at the first start or wake within 7 days
+CATCH_UP = timedelta(days=7)  # prepared at the first start or wake within 7 days
 FOCUS_JOB = "focus_prompt"
 PICK_JOB = "pick_mode"
 NO_FOCUS_JOB = "no_focus_notice"

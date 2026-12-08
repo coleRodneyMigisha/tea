@@ -1,4 +1,4 @@
-"""Snapshot states for the New blog screen (UI_DESIGN 3.2), drawn in the main window.
+"""Snapshot states for the New blog screen, drawn in the main window.
 
 Qt is imported inside the builders, so `snap` can set QT_QPA_PLATFORM before Qt loads.
 """

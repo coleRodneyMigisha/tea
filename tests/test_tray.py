@@ -1,4 +1,4 @@
-"""Tray icon and menu (UI_DESIGN section 5)."""
+"""Tray icon and menu."""
 
 from datetime import datetime
 from zoneinfo import ZoneInfo

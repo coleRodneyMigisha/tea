@@ -1,4 +1,4 @@
-"""Choice and scale inputs for the question popup (UI_DESIGN section 4).
+"""Choice and scale inputs for the question popup.
 
 Both are exclusive button groups: arrow keys move inside them and Tab leaves them, the usual
 radio-group behaviour. `value()` is the stored answer text ("" when nothing is picked).

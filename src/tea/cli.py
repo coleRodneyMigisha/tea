@@ -1,4 +1,4 @@
-"""Dev and recovery commands: `tea packet` and `tea import-reply` (ARCHITECTURE 12)."""
+"""Dev and recovery commands: `tea packet` and `tea import-reply`."""
 
 import argparse
 import sys

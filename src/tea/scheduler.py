@@ -1,9 +1,9 @@
-"""Job evaluation and catch-up: the pure half of the scheduler (ARCHITECTURE 4).
+"""Job evaluation and catch-up: the pure half of the scheduler.
 
 `load_state` reads the database once; `evaluate(now, state)` returns the actions due, in the
 order they must run. Within one pass, evaluate applies its own actions to its working copy
 of the state, so a rollover is seen by the improve rule and pick mode by the packet rule
-(TESTING scenario 6). The Qt shell that runs it lives in `scheduler_runner.py`.
+The Qt shell that runs it lives in `scheduler_runner.py`.
 """
 
 from collections.abc import Mapping
@@ -294,7 +294,7 @@ def evaluate(now: datetime, state: SchedulerState, tz: tzinfo | None = None) -> 
             ):
                 out.append(PreparePacket("improve", this, b.id))
         if (
-            not s.pick_enabled  # ARCHITECTURE 4: the pick switch off case
+            not s.pick_enabled  # the pick switch off case
             and not week.focus
             and not week.pick_mode
             and state.job(NO_FOCUS_JOB, this).status != "done"

@@ -1,4 +1,4 @@
-"""New blog screen (UI_DESIGN 3.2): one scrolling form in a panel, at most 720 wide.
+"""New blog screen: one scrolling form in a panel, at most 720 wide.
 
 The screen only holds the form and emits what the owner asked for; `ui/new_blog_flow.py`
 owns the blog row, mounts the dropzone and runs the scope session.

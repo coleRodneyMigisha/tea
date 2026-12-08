@@ -5,10 +5,6 @@ import pytest
 
 from tea.db.connection import connect, migrate, open_db, schema_version
 
-ROOT = Path(__file__).resolve().parent.parent
-DOC_SQL = ROOT / "docs" / "DATA_MODEL.sql"
-MIGRATION = ROOT / "src" / "tea" / "migrations" / "001_initial.sql"
-
 
 def _shape(conn: sqlite3.Connection) -> dict[str, list[tuple[str, str, int, int]]]:
     tables = [
@@ -23,24 +19,7 @@ def _shape(conn: sqlite3.Connection) -> dict[str, list[tuple[str, str, int, int]
     }
 
 
-def _indexes(conn: sqlite3.Connection) -> set[str]:
-    return {
-        r[0]
-        for r in conn.execute(
-            "SELECT name FROM sqlite_master WHERE type='index' AND sql IS NOT NULL"
-        )
-    }
-
-
-def test_migration_file_is_copy_of_docs() -> None:
-    assert MIGRATION.read_text() == DOC_SQL.read_text()
-
-
-def test_schema_matches_data_model(conn: sqlite3.Connection) -> None:
-    reference = sqlite3.connect(":memory:")
-    reference.executescript(DOC_SQL.read_text())
-    assert _shape(conn) == _shape(reference)
-    assert _indexes(conn) == _indexes(reference)
+def test_schema_tables(conn: sqlite3.Connection) -> None:
     assert set(_shape(conn)) == {
         "meta",
         "blogs",

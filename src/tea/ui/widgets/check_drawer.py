@@ -1,7 +1,7 @@
-"""Check before posting drawer (UI_DESIGN 3.3): checklist, claims, sources, notes, warnings.
+"""Check before posting drawer: checklist, claims, sources, notes, warnings.
 
 The AI disclosure toggle and its checklist item are left out: the owner dropped the
-disclosure (DEVIATIONS M1). Checklist ticks are not enforced and last while tea runs.
+disclosure. Checklist ticks are not enforced and last while tea runs.
 """
 
 import html

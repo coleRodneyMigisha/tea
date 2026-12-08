@@ -1,10 +1,10 @@
-"""Markdown to Medium-safe HTML and plain text, with formatting warnings (ARCHITECTURE 7).
+"""Markdown to Medium-safe HTML and plain text, with formatting warnings.
 
 Medium's editor has a title, two heading sizes, bold, italic, links, flat lists, block
-quotes and code blocks (MEDIUM_NOTES 2). So tea emits one H1, then H2 and H3 only, and
+quotes and code blocks. So tea emits one H1, then H2 and H3 only, and
 never tables, deeper headings, nested lists, raw HTML or images. Each of those, when the
 draft has it, adds one warning code. There is no disclosure line: the owner dropped it
-(DEVIATIONS M1). Rendering never raises.
+Rendering never raises.
 """
 
 import html

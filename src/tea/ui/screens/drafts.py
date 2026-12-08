@@ -1,4 +1,4 @@
-"""Drafts screen (UI_DESIGN 3.3): grouped list on the left, the draft or a waiting hand-off.
+"""Drafts screen: grouped list on the left, the draft or a waiting hand-off.
 
 The list is 300 wide and narrows first (down to 220) when the window is tight; the reading
 column keeps at least 320 with the drawer open (owner approved, M7). `DraftsFlow` fills it.

@@ -1,4 +1,4 @@
-"""What the This week screen shows (UI_DESIGN 3.1), worked out from the database without Qt.
+"""What the This week screen shows, worked out from the database without Qt.
 
 Ring states, in order of precedence: Prompt ready and Ready (the work exists, so they show
 even while paused), then Paused, then No focus, Pick mode and Steeping.

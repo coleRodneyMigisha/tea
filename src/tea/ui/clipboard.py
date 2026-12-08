@@ -1,4 +1,4 @@
-"""Clipboard writes: rich text for Medium (HTML plus plain text) and plain text (ARCHITECTURE 7)."""
+"""Clipboard writes: rich text for Medium (HTML plus plain text) and plain text."""
 
 from PySide6.QtCore import QMimeData
 from PySide6.QtGui import QGuiApplication

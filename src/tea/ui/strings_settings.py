@@ -1,6 +1,6 @@
 """User-facing text for Settings, backup, autostart and `tea doctor` (re-exported by strings)."""
 
-# Settings (UI_DESIGN 3.4)
+# Settings
 SETTINGS_SECTIONS = {
     "schedule": "Schedule",
     "topic": "Topic",

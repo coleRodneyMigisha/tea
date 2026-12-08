@@ -1,4 +1,4 @@
-"""Lenient parser for pasted replies (docs/PASTE_FORMAT.md). Never raises."""
+"""Lenient parser for pasted replies. Never raises."""
 
 import logging
 import re

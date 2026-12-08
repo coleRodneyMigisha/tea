@@ -1,4 +1,4 @@
-"""`tea install-autostart` and `uninstall-autostart` (ARCHITECTURE 11, UBUNTU_NOTES 5).
+"""`tea install-autostart` and `uninstall-autostart`.
 
 Renders `desktop/*.desktop` with the absolute path to the `tea` command and installs the icons.
 Everything written is listed in `_entries`, so uninstalling removes exactly that and any folder

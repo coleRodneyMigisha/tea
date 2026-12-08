@@ -1,4 +1,4 @@
-"""Manual mode (SPEC 5): the New blog form, its scope session and the `manual` hand-off.
+"""Manual mode: the New blog form, its scope session and the `manual` hand-off.
 
 The form owns one blog row (origin `manual`, status `scoping`) from the moment the screen
 needs it, because attached files are stored per blog. The row has no questions until the

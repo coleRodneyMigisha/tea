@@ -1,4 +1,4 @@
-"""WCAG contrast of the text pairs the theme really paints (UI_DESIGN 9, M11)."""
+"""WCAG contrast of the text pairs the theme really paints."""
 
 import json
 

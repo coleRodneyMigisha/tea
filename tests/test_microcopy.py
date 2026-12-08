@@ -1,4 +1,4 @@
-"""Every message in UI_DESIGN 8 reads as written and is reachable from real code (M11)."""
+"""Every user message reads as written and is reachable from real code (M11)."""
 
 import re
 from pathlib import Path
@@ -9,8 +9,8 @@ from tea.db.rows import Draft
 from tea.ui import strings
 from tea.ui.widgets.handoff_parts import summary_text
 
-# (constant in strings.py, the text in UI_DESIGN 8). The disclosure notice is left out:
-# the owner dropped that feature (DEVIATIONS M1).
+# (constant in strings.py, the expected text). The disclosure notice is left out:
+# the owner dropped that feature.
 MESSAGES = [
     ("COPIED_FOR_MEDIUM", "Copied for Medium"),
     ("AFTER_COPY", "Copied. Mark as posted when it's live."),

@@ -1,7 +1,7 @@
 """The owner's actions on hand-offs and drafts: copy, edit, post, regenerate, check, delete.
 
 The hand-off dialog and the Drafts screen call these; none of them touch Qt. `body_markdown`
-is never changed: edits go to `edited_markdown` (SPEC 7).
+is never changed: edits go to `edited_markdown`.
 """
 
 import logging
@@ -58,7 +58,7 @@ def continue_prompt() -> str:
 
 
 def set_pick_topic(repos: Repos, handoff_id: int, topic: str) -> bool:
-    """File a pick-mode draft under the topic the owner typed (SPEC 3.3).
+    """File a pick-mode draft under the topic the owner typed.
 
     The week's focus is set only when the owner has not set one (as on import).
     """
@@ -160,7 +160,7 @@ def regenerate(
 def second_pass(
     repos: Repos, settings: Settings, clock: Clock, blog_id: int
 ) -> tuple[Handoff, int | None]:
-    """An `audit` hand-off for the blog's latest draft (Second-pass check, SPEC 3.3)."""
+    """An `audit` hand-off for the blog's latest draft (Second-pass check)."""
     with repos.transaction():
         old = _supersede_open(repos, blog_id, ("audit",))
         week = packets.week_of(repos, blog_id)

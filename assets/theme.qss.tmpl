@@ -32,7 +32,7 @@ QPushButton[variant="quiet"]:hover { color: {{ink}}; background: {{primary_soft}
 QPushButton[variant="danger"] { color: {{attention}}; border-color: {{attention}}; background: transparent; }
 /* Focus rings for the variants: the plain :focus rule above loses to the variant rules.
    Quiet buttons get the matcha ring; a matcha ring is invisible on the matcha fill, so
-   primary buttons get an ink ring (see DEVIATIONS, M4). */
+   primary buttons get an ink ring. */
 QPushButton[variant="quiet"]:focus { border: 2px solid {{focus_ring}}; padding: 6px 14px; }
 QPushButton[variant="primary"]:focus { border: 2px solid {{ink}}; padding: 7px 15px; }
 QPushButton[variant="danger"]:focus { border: 2px solid {{focus_ring}}; padding: 7px 15px; }
@@ -124,7 +124,7 @@ QWidget#Content { background: {{bg}}; }
 QPushButton#RailFooter[state="paused"] { color: {{ink}}; } /* icon is amber; amber text fails 4.5:1 in light */
 QLabel[role="display"][muted="true"] { color: {{muted}}; }
 
-/* Dropzone (M6, UI_DESIGN 3.2). The dashed 1.5 px border and drag-over fill are painted by
+/* Dropzone. The dashed 1.5 px border and drag-over fill are painted by
    the widget from theme colors; QSS widths are whole pixels. */
 QFrame#DropArea { background: transparent; border: none; }
 /* A transparent 2 px border at rest, so the focus ring never changes the size; 32 px tall. */
@@ -137,14 +137,14 @@ QLabel[role="error"] { color: {{attention}}; }
 QProgressBar { background: {{line}}; border: none; border-radius: 3px; max-height: 6px; min-height: 6px; }
 QProgressBar::chunk { background: {{primary}}; border-radius: 3px; }
 
-/* Hand-off dialog (UI_DESIGN 3.5) */
+/* Hand-off dialog */
 QLabel#StepMarker { border: 1.5px solid {{line}}; border-radius: 12px; color: {{muted}}; font-weight: 600; font-size: {{px_caption}}px; background: transparent; }
 QLabel#StepMarker[done="true"] { border-color: {{primary}}; background: {{primary_soft}}; color: {{ink}}; }
 QFrame#ImportNotes { background: {{surface}}; border: 1px solid {{line}}; border-left: 3px solid {{amber}}; border-radius: {{r_control}}px; }
 QLabel#Toast { background: {{ink}}; color: {{bg}}; border-radius: {{r_control}}px; padding: 8px 14px; font-weight: 500; }
 QLabel#Chip[state="version"] { background: transparent; color: {{ink}}; border-color: {{line}}; }
 
-/* Drafts (UI_DESIGN 3.3) */
+/* Drafts */
 QListWidget#DraftsList { background: {{surface}}; border: 1px solid {{line}}; border-radius: {{r_panel}}px; padding: 6px 0; }
 QListWidget#DraftsList::item { padding: 0; margin: 1px 6px; }
 QLabel#GroupHeading { color: {{muted}}; font-size: {{px_caption}}px; font-weight: 600; padding: 10px 12px 2px 12px; }
@@ -170,7 +170,7 @@ QPushButton[pill="true"]:hover { border-color: {{primary}}; }
 QPushButton[pill="true"]:focus { border: 2px solid {{focus_ring}}; padding: 3px 11px; }
 
 /* Settings (M10): spin box, time box and drop-down arrows. The chevrons are QSS-only icons (not in the
-   UI_DESIGN icon set), recolored to muted by the theme. */
+   app's icon set), recolored to muted by the theme. */
 QSpinBox::up-button, QTimeEdit::up-button { subcontrol-origin: border; subcontrol-position: top right; width: 24px; border: none; border-left: 1px solid {{line}}; background: transparent; }
 QSpinBox::down-button, QTimeEdit::down-button { subcontrol-origin: border; subcontrol-position: bottom right; width: 24px; border: none; border-left: 1px solid {{line}}; background: transparent; }
 QSpinBox::up-button:hover, QSpinBox::down-button:hover, QTimeEdit::up-button:hover, QTimeEdit::down-button:hover { background: {{primary_soft}}; }

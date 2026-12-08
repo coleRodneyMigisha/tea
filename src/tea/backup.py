@@ -1,4 +1,4 @@
-"""Export and restore a backup: a zip of the database and the uploads folder (SPEC 8).
+"""Export and restore a backup: a zip of the database and the uploads folder.
 
 Layout of the zip: `tea.db` and `uploads/<blog id>/<file>`, so unzipping it into the data folder
 is also a restore. The export reads the database with SQLite's backup API, so rows still in the

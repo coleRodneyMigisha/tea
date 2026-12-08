@@ -1,4 +1,4 @@
-"""Tray icon and menu (UI_DESIGN 5). Works without a tray: the app checks availability."""
+"""Tray icon and menu. Works without a tray: the app checks availability."""
 
 from datetime import datetime, tzinfo
 

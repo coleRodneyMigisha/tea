@@ -1,4 +1,4 @@
-"""Floating question popup (UI_DESIGN section 4): text, choice and scale questions.
+"""Floating question popup: text, choice and scale questions.
 
 Answers are handed to `save(question, text, skipped)` one at a time, on Next and Skip, so
 Later or a crash keeps everything answered so far. `finished` says how the popup closed.

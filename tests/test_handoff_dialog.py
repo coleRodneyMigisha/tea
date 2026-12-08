@@ -1,4 +1,4 @@
-"""Hand-off dialog (UI_DESIGN 3.5, TESTING 4): steps, import, summary, notes and recovery."""
+"""Hand-off dialog: steps, import, summary, notes and recovery."""
 
 from collections.abc import Callable, Iterator
 from pathlib import Path
@@ -199,7 +199,7 @@ def test_paste_a_different_reply_reimports_as_new_version(
     assert [x.version for x in repos.drafts.list_for_blog(h.blog_id)] == [1, 2]
 
 
-# Malformed replies: notes and recovery buttons (SPEC 3.3, acceptance 2)
+# Malformed replies: notes and recovery buttons
 
 EXPECTED: dict[str, tuple[list[str], list[str]]] = {
     "no_tags": ([strings.PARSE_NO_DRAFT, strings.PARSE_NO_VERIFICATION], ["audit"]),

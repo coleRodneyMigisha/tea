@@ -1,4 +1,4 @@
-"""Draft view (SPEC 7, UI_DESIGN 3.3): header, actions, versions, reading or editing, drawer."""
+"""Draft view: header, actions, versions, reading or editing, drawer."""
 
 import logging
 import re

@@ -1,4 +1,4 @@
-"""Manual mode in the UI (SPEC 5): the New blog form, its scope session and the hand-off.
+"""Manual mode in the UI: the New blog form, its scope session and the hand-off.
 
 Start questions saves the form, creates the scope questions and opens the popup, which
 takes focus (the owner started it). Every answer is saved at once; Later closes the popup

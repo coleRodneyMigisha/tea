@@ -1,4 +1,4 @@
-"""Settings screen (UI_DESIGN 3.4): every item, validation messages, data and about actions."""
+"""Settings screen: every item, validation messages, data and about actions."""
 
 import zipfile
 from datetime import time

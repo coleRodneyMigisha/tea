@@ -1,4 +1,4 @@
-"""Opens hand-off dialogs and remembers what the owner did in them (UI_DESIGN 3.5).
+"""Opens hand-off dialogs and remembers what the owner did in them.
 
 One dialog per hand-off. Closing a dialog drops the widget but keeps its pasted text and
 whether Claude was opened, for as long as tea runs (owner approved, M7), so reopening it

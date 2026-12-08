@@ -1,4 +1,4 @@
-"""CLI surface tests (ARCHITECTURE section 12)."""
+"""CLI surface tests."""
 
 import subprocess
 import sys

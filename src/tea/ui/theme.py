@@ -27,38 +27,38 @@ ICON_NAMES = (
     "edit", "external-link", "chevron", "drag-handle", "clock", "pause",
 )  # fmt: skip
 
-# Sizes from UI_DESIGN that the token file does not carry.
+# Sizes that the token file does not carry.
 _EXTRA_PX = {
     "icon": 20,
     "wordmark_icon": 28,
     "wordmark": 24,
     "panel_padding": 20,
-    # Question popup (UI_DESIGN 4): card height range and its green-tinted shadow.
+    # Question popup: card height range and its green-tinted shadow.
     "popup_min_height": 240,
     "popup_max_height": 520,
     "popup_shadow_blur": 24,
     "popup_shadow_y": 8,
     # Answers preview dialog: the same width as the focus dialog.
     "dialog_width": 520,
-    # New blog form (UI_DESIGN 3.2): a single panel, max width 720.
+    # New blog form: a single panel, max width 720.
     "form_max_width": 720,
-    # Steep ring (UI_DESIGN 3.1): 240 x 240, 14 px track and arc.
+    # Steep ring: 240 x 240, 14 px track and arc.
     "ring": 240,
     "ring_stroke": 14,
-    # Hand-off dialog (UI_DESIGN 3.5): 680 wide.
+    # Hand-off dialog: 680 wide.
     "handoff_dialog_width": 680,
-    # Drafts (UI_DESIGN 3.3): list 300 (narrows first, down to 180), drawer 320, and the
+    # Drafts: list 300 (narrows first, down to 180), drawer 320, and the
     # reading column never narrower than 280, so all three fit the default 1120 window.
     "drafts_list": 300,
     "drafts_list_min": 180,
     "drawer_width": 320,
     "reading_min": 280,
 }
-# Fractional line widths from UI_DESIGN, drawn with QPainter: the dropzone's dashed border.
+# Fractional line widths, drawn with QPainter: the dropzone's dashed border.
 DPI_TOLERANCE = 0.02  # a dpi scale this close to 1 is "Qt saw no scaling"
 SCALE_MIN, SCALE_MAX = 0.5, 3.0
 _EXTRA_STROKE = {"dropzone_border": 1.5}
-# Type sizes UI_DESIGN names that the token type scale lacks: the ring's centre text.
+# Type sizes that the token type scale lacks: the ring's centre text.
 _EXTRA_TYPE_PX = {"ring_centre": 28}
 _RGBA = re.compile(r"rgba\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*,\s*([\d.]+)\s*\)")
 # Icons referenced from the QSS template, and the color role each is drawn in.

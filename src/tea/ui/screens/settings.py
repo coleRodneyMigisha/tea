@@ -1,4 +1,4 @@
-"""Settings screen (UI_DESIGN 3.4): one scrolling column of panels with plain headings.
+"""Settings screen: one scrolling column of panels with plain headings.
 
 Every control saves as soon as it changes (text boxes when the owner leaves them, the style
 notes a moment after typing). A value the model rejects is not saved; its message sits under

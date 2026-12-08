@@ -1,4 +1,4 @@
-"""tea install-autostart and uninstall-autostart (M10, UBUNTU_NOTES 5, ARCHITECTURE 11)."""
+"""tea install-autostart and uninstall-autostart."""
 
 import subprocess
 import sys

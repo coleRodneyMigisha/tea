@@ -1,4 +1,4 @@
-"""Status chip (UI_DESIGN 6, principle 3): pill, caption text and an icon in the text color."""
+"""Status chip: pill, caption text and an icon in the text color."""
 
 import pytest
 from PySide6.QtGui import QColor

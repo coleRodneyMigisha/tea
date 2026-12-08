@@ -1,4 +1,4 @@
-"""Keyboard, focus, hit areas and scale on every screen state (UI_DESIGN 9, M11).
+"""Keyboard, focus, hit areas and scale on every screen state.
 
 Every state the snapshot tool can build is opened in light at 100% and dark at 125%, and each
 interactive widget on it is checked.

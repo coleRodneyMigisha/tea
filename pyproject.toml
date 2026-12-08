@@ -34,7 +34,7 @@ packages = ["src/tea"]
 [tool.ruff]
 line-length = 100
 target-version = "py312"
-# Python files only: newer ruff also formats code blocks in Markdown, which would rewrite docs/.
+# Python files only: newer ruff also formats code blocks in Markdown, which would rewrite the prompts.
 include = ["*.py", "*.pyi"]
 
 [tool.ruff.lint]

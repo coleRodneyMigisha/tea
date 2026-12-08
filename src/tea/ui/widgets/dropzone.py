@@ -1,4 +1,4 @@
-"""Attachment drop zone (UI_DESIGN 3.2): drop or choose files, leave out, remove, progress.
+"""Attachment drop zone: drop or choose files, leave out, remove, progress.
 
 Files are copied by `workers` into the blog's uploads folder; the row is written on the GUI
 thread when a copy finishes, so workers never touch SQLite. tea never opens the files.

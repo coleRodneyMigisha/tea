@@ -1,6 +1,6 @@
 """Store attachment copies, enforce limits (20 files, 50 MB), list for prompts.
 
-tea never opens, reads or uploads the owner's files (DECISIONS D4). It copies the bytes into
+tea never opens, reads or uploads the owner's files. It copies the bytes into
 `<data>/uploads/<blog_id>/`, records name, extension and size, and keeps the list. Copies are
 written to `<name>.part` first and renamed at the end, so a cancelled or failed copy leaves
 nothing behind. A name already taken gets " (2)", " (3)" and so on; nothing is overwritten.

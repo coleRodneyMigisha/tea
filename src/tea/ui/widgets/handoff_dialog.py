@@ -1,4 +1,4 @@
-"""Hand-off dialog (UI_DESIGN 3.5, SPEC 3.1 and 3.3).
+"""Hand-off dialog.
 
 Three steps: copy the prompt, open Claude, paste the reply. After import it shows a summary
 with import notes and the recovery buttons. The dialog is non-modal and can be closed at any

@@ -1,4 +1,4 @@
-"""Single instance: QLockFile plus a local socket (ARCHITECTURE section 1)."""
+"""Single instance: QLockFile plus a local socket."""
 
 import subprocess
 import sys

@@ -97,7 +97,7 @@ Two commands help when you want to work without the window: `tea packet` prints 
 
 ## Things to know
 
-- Medium has an AI-content policy. Read `docs/MEDIUM_NOTES.md` before you post.
+- Medium has an AI-content policy. Check it before you post.
 - Claude's chat has its own limits (message length, file sizes, web search, your plan's allowance). tea shows the prompt's word count. If a prompt is too long for your chat, lower **Maximum answers in a prompt** in Settings.
 - "Trending" means recent coverage by at least two independent reputable publishers, found by Claude's web search in your chat. It is not social-media analytics.
 
@@ -110,4 +110,4 @@ make test    # offscreen Qt tests
 make lint    # ruff and mypy
 ```
 
-Read `CLAUDE.md` for the rules, `PROGRESS.md` for what is built, and `docs/` for the design. Screens are rendered to PNG for review with `python -m tea.devtools.snap`.
+Screens are rendered to PNG for review with `python -m tea.devtools.snap`.

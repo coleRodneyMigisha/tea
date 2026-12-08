@@ -1,4 +1,4 @@
-"""Steep ring progress widget (UI_DESIGN 3.1), painted with QPainter.
+"""Steep ring progress widget, painted with QPainter.
 
 The arc runs clockwise from 12 o'clock, coloured by a conical gradient through the steep
 stops, so it darkens from jade to oolong as the week steeps. Full states use a solid stop:

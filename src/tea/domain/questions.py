@@ -1,6 +1,6 @@
 """Question seeding, template instantiation, weighted selection, session mix, cooldown.
 
-Pools (SPEC 6): the seed bank, focus questions for the week, improvement questions for a
+Pools: the seed bank, focus questions for the week, improvement questions for a
 carried-over draft, and manual-mode scope questions for a blog. A question counts as asked
 when the owner answers or skips it; closing the popup does not count.
 """

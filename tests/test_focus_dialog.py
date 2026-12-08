@@ -1,4 +1,4 @@
-"""Focus dialog (UI_DESIGN 4, focus dialog)."""
+"""Focus dialog."""
 
 import pytest
 from PySide6.QtCore import Qt

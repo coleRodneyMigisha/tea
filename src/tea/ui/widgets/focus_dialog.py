@@ -1,4 +1,4 @@
-"""Weekly focus dialog (UI_DESIGN 4, "Focus dialog"): a centred, non-modal QDialog."""
+"""Weekly focus dialog: a centred, non-modal QDialog."""
 
 from PySide6.QtCore import QEvent, QObject, Qt, Signal
 from PySide6.QtGui import QKeyEvent

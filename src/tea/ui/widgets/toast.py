@@ -1,4 +1,4 @@
-"""Toast: a short message at the bottom of a window that hides itself (UI_DESIGN 6).
+"""Toast: a short message at the bottom of a window that hides itself.
 
 It is a child label, not a window, so it never takes focus. Screen readers get the text
 through the label's accessible name.

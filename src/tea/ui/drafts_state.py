@@ -1,4 +1,4 @@
-"""Drafts list view model (UI_DESIGN 3.3): groups, entries, dates and reading time."""
+"""Drafts list view model: groups, entries, dates and reading time."""
 
 from dataclasses import dataclass
 from datetime import datetime, timedelta
@@ -125,7 +125,7 @@ def groups(repos: Repos, now: datetime) -> list[Group]:
 
 
 def status_note(repos: Repos, blog: Blog) -> str:
-    """UI_DESIGN 8: the Shelved message, or the note on a topic tea picked; else empty."""
+    """The Shelved message, or the note on a topic tea picked; else empty."""
     if blog.status == "shelved":
         return strings.SHELVED
     picked = blog.topic_origin == "auto_trending"

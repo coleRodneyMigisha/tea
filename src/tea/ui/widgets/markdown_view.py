@@ -1,4 +1,4 @@
-"""Read-only Markdown view: the reading pane (SPEC 7, UI_DESIGN 3.3).
+"""Read-only Markdown view: the reading pane.
 
 The reading face at the reading size with a 1.65 line height, in a column at most 680 wide that
 stays centred in the pane. Raw HTML in a draft is shown as text, never rendered.

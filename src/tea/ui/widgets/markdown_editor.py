@@ -1,4 +1,4 @@
-"""Markdown editor for the draft view (UI_DESIGN 3.3): same serif, size and column as reading.
+"""Markdown editor for the draft view: same serif, size and column as reading.
 
 Changes are saved at most every 2 seconds (`saved` carries the text); `flush` saves at once.
 It edits plain text: pasted formatting is dropped so the draft stays Markdown.

@@ -1,4 +1,4 @@
-"""Drafts screen and draft view (UI_DESIGN 3.3, TESTING 4)."""
+"""Drafts screen and draft view."""
 
 from collections.abc import Iterator
 from dataclasses import dataclass

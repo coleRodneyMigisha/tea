@@ -1,4 +1,4 @@
-"""HandoffFlow: one dialog per hand-off, state kept across closing (TESTING 4)."""
+"""HandoffFlow: one dialog per hand-off, state kept across closing."""
 
 from collections.abc import Iterator
 

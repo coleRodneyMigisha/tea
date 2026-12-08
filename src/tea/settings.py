@@ -1,6 +1,6 @@
 """Pydantic Settings model, load and save (JSON in the config dir).
 
-Fields follow ARCHITECTURE section 9, minus the disclosure fields (owner decision, see DEVIATIONS).
+There are no disclosure fields.
 """
 
 import json
@@ -25,7 +25,7 @@ class SettingsError(ValueError):
 class Settings(BaseModel):
     model_config = ConfigDict(extra="ignore", validate_assignment=True)
 
-    # Schedule (DECISIONS D8)
+    # Schedule
     focus_day: Weekday = 0
     focus_time: time = time(9, 0)
     pick_enabled: StrictBool = True
@@ -98,7 +98,7 @@ def _seed() -> Settings:
     return Settings(
         interests=list(seed.get("interests", [])),
         region=seed.get("region", ""),
-        reduce_motion=desktop.animations_disabled(),  # UBUNTU_NOTES 7: the desktop's choice
+        reduce_motion=desktop.animations_disabled(),  # the desktop's choice
     )
 
 

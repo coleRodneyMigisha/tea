@@ -1,4 +1,4 @@
-"""Provider protocol and ManualProvider, the only provider in v1 (ARCHITECTURE 5).
+"""Provider protocol and ManualProvider, the only provider in v1.
 
 Keep this interface so an automated provider could be added later. Do not implement one.
 """

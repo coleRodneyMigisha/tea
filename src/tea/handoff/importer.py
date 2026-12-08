@@ -1,4 +1,4 @@
-"""Turn a pasted reply into a new draft version and update statuses (ARCHITECTURE 5).
+"""Turn a pasted reply into a new draft version and update statuses.
 
 A bad reply never raises: it is stored with warnings. Only a missing hand-off or blog raises.
 """
@@ -15,7 +15,7 @@ from tea.ui.strings import UNTITLED_DRAFT
 
 log = logging.getLogger(__name__)
 
-NO_TOPIC = "no_topic"  # pick mode, but the reply named no <topic>: the owner types it (SPEC 3.3)
+NO_TOPIC = "no_topic"  # pick mode, but the reply named no <topic>: the owner types it
 
 
 @dataclass(frozen=True)
@@ -39,7 +39,7 @@ def _draft_kind(handoff_kind: str, has_drafts: bool) -> str:
 
 
 def pick_applies(repos: Repos, status: str, week: date | None) -> bool:
-    """Never overwrite a focus the owner set, nor apply a superseded pick hand-off (SPEC 4.1)."""
+    """Never overwrite a focus the owner set, nor apply a superseded pick hand-off."""
     if status == "superseded":
         return False
     w = repos.weeks.get(week) if week is not None else None

@@ -1,4 +1,4 @@
-"""Build the grouped "my answers" section of a packet (ARCHITECTURE section 5).
+"""Build the grouped "my answers" section of a packet.
 
 Which answers count for a blog: bank questions (the owner's general voice), focus questions
 for the blog's week, and scope and improvement questions for the blog itself.

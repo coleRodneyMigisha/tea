@@ -1,10 +1,10 @@
-"""Every user-facing string. Voice rules: docs/UI_DESIGN.md section 8."""
+"""Every user-facing string."""
 
 # App
 APP_NAME = "tea"
 WORDMARK = "tea"
 
-# Navigation rail (UI_DESIGN 2)
+# Navigation rail
 NAV_WEEK = "This week"
 NAV_NEW = "New blog"
 NAV_DRAFTS = "Drafts"
@@ -27,7 +27,7 @@ EMPTY_FOCUS = (
 )
 EMPTY_DRAFTS = "No drafts yet. Your first prompt is ready on Friday, or start one from New blog."
 
-# Tray (UI_DESIGN 5)
+# Tray
 TRAY_TOOLTIP = "tea"
 TRAY_OPEN = "Open tea"
 TRAY_ANSWER = "Answer questions now"
@@ -38,7 +38,7 @@ TRAY_QUIT = "Quit"
 TRAY_DUE = "Prompt due {when}"
 TRAY_DUE_TODAY = "today"
 
-# Microcopy (UI_DESIGN 8)
+# Microcopy
 COPIED_FOR_MEDIUM = "Copied for Medium"
 AFTER_COPY = "Copied. Mark as posted when it's live."
 PROMPT_COPIED = "Prompt copied"
@@ -80,7 +80,7 @@ AUTO_TOPIC_NOTE = "Topic picked by tea. No answers were given for this focus."
 CARRIED_OVER = "Carried over from last week. An improvement prompt is prepared on Friday."
 SHELVED = "Shelved. tea won't prepare anything for this draft unless you revive it."
 
-# This week (UI_DESIGN 3.1)
+# This week
 SET_FOCUS = "Set focus"
 SET_OWN_TOPIC = "Set my own topic"
 EDIT_FOCUS = "Edit focus"
@@ -105,14 +105,14 @@ ANSWERED = "{n} answered"
 ANSWER_FEW = "Answer a few questions"
 WHAT_CLAUDE_TOLD = "What Claude will be told"
 
-# Focus dialog (UI_DESIGN 4)
+# Focus dialog
 FOCUS_TITLE = "What's the focus this week?"
 FOCUS_HINT = "If you don't set one, tea asks Claude to pick a trending topic on Friday."
 FOCUS_CARRIED = "Last week's draft is kept and improved with this week's answers."
 FOCUS_SAVE = "Set focus"
 FOCUS_LATER = "Not now"
 
-# Notifications (UI_DESIGN 5)
+# Notifications
 NOTIFY_PROMPT_READY = "Your draft prompt is ready"
 NOTIFY_TWO_READY = "Two prompts are ready"
 NOTIFY_REMINDER = "Still waiting for Claude's reply"
@@ -130,7 +130,7 @@ NOTIFY_OPEN_HANDOFF = "Open hand-off"
 NOTIFY_SET_FOCUS = "Set focus"
 NOTIFY_SET_OWN_TOPIC = "Set my own topic"
 
-# Question popup (UI_DESIGN 4)
+# Question popup
 POPUP_PROGRESS = "Question {n} of {m}"
 POPUP_NEXT = "Next"
 POPUP_DONE = "Done"
@@ -141,7 +141,7 @@ POPUP_LATER_TOOLTIP = "Close for now. Your answers so far are kept."
 POPUP_SCALE_POINT = "{n} of 5"
 POPUP_SCALE_END = "{n} of 5, {label}"
 
-# Answers preview (SPEC 6)
+# Answers preview
 PREVIEW_TITLE = "What Claude will be told about you"
 PREVIEW_INTRO = "This is the answers section exactly as it appears in a prompt."
 PREVIEW_EMPTY = "No answers yet. Answer a few questions and they show up here."
@@ -166,7 +166,7 @@ PM = "pm"
 DOCTOR_FONT_SYSTEM = "installed on the system"
 INSTANCE_NOT_RESPONDING = "Another tea holds the lock but does not answer. Quit it and try again."
 
-# Dropzone (UI_DESIGN 3.2)
+# Dropzone
 DROP_LEAD = "Drop files here or"
 DROP_CHOOSE = "choose files"
 DROP_HINT = "Any file. Up to 20 files, 50 MB each. You attach them in Claude."
@@ -181,7 +181,7 @@ CANCEL_COPY = "Cancel"
 SIZE_MB = "{n} MB"
 SIZE_KB = "{n} KB"
 
-# Hand-off dialog (UI_DESIGN 3.5, SPEC 3)
+# Hand-off dialog
 HANDOFF_TITLES = {
     "weekly": "Write this week's draft",
     "weekly_pick": "Write this week's draft",
@@ -211,7 +211,7 @@ PICK_TOPIC_PLACEHOLDER = "The topic Claude chose"
 SAVE_TOPIC = "Save topic"
 CLOSE = "Close"
 
-# Drafts (UI_DESIGN 3.3)
+# Drafts
 GROUP_WAITING = "Waiting for Claude"
 GROUP_READY = "Ready"
 GROUP_CARRIED = "Carried over"
@@ -288,7 +288,7 @@ DATE_YEAR = "{day} {month} {year}"
 CANCEL = "Cancel"
 OPEN_HANDOFF_PANE = "Open hand-off"
 
-# New blog (UI_DESIGN 3.2)
+# New blog
 NEW_TOPIC = "Topic"
 NEW_COVER = "What should it cover?"
 NEW_AUDIENCE = "Who is it for? (optional)"

@@ -1,4 +1,4 @@
-"""QRunnable wrapper, signals and cancellation for slow work (ARCHITECTURE 3).
+"""QRunnable wrapper, signals and cancellation for slow work.
 
 `run(fn, *args, on_done=, on_error=, on_progress=)` calls `fn(*args, progress=, cancelled=)` on
 the shared `QThreadPool`. `progress(done, total)` and the result or exception reach the GUI

@@ -1,4 +1,4 @@
-"""domain/medium: Medium-safe HTML, plain text and formatting warnings (TESTING 3)."""
+"""domain/medium: Medium-safe HTML, plain text and formatting warnings."""
 
 from pathlib import Path
 
@@ -113,6 +113,6 @@ def test_golden(name: str) -> None:
 
 
 def test_no_disclosure_line_is_ever_inserted() -> None:
-    """Owner dropped the AI disclosure (DEVIATIONS M1)."""
+    """Owner dropped the AI disclosure."""
     out = medium.render("# T\n\nOne.\n\nTwo.\n")
     assert out.html == "<h1>T</h1>\n<p>One.</p>\n<p>Two.</p>"

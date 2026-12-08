@@ -1,4 +1,4 @@
-"""Main window: left rail with four destinations and one content area (UI_DESIGN 2)."""
+"""Main window: left rail with four destinations and one content area."""
 
 from collections.abc import Callable
 from functools import partial
@@ -150,7 +150,7 @@ class MainWindow(QMainWindow):
     def _refresh_footer(self) -> None:
         paused = self.settings.pause_automation
         self.footer.setText(strings.AUTOMATION_PAUSED if paused else strings.AUTOMATION_ON)
-        # Status is text plus color plus an icon (UI_DESIGN 1, principle 3).
+        # Status is text plus color plus an icon.
         self.footer.setProperty("state", "paused" if paused else "on")
         self.footer.setIcon(self.theme.icon("pause", "amber") if paused else QIcon())
         self.footer.setIconSize(self.theme.icon_size())

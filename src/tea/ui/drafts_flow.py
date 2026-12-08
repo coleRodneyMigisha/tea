@@ -1,4 +1,4 @@
-"""Drafts controller: fills the Drafts screen and routes its actions (UI_DESIGN 3.3)."""
+"""Drafts controller: fills the Drafts screen and routes its actions."""
 
 from collections.abc import Callable
 

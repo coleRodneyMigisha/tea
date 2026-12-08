@@ -1,4 +1,4 @@
-"""One running tea per user: QLockFile plus a local socket (ARCHITECTURE section 1).
+"""One running tea per user: QLockFile plus a local socket.
 
 The socket is a Unix domain socket in the runtime dir. It never touches the network.
 """

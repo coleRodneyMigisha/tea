@@ -1,4 +1,4 @@
-"""Build a packet (the prompt text) for each hand-off kind from DB state (ARCHITECTURE 5)."""
+"""Build a packet (the prompt text) for each hand-off kind from DB state."""
 
 import re
 from dataclasses import dataclass, field

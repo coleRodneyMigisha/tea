@@ -1,4 +1,4 @@
-"""This week screen (UI_DESIGN 3.1): the steep ring, the focus and the questions card.
+"""This week screen: the steep ring, the focus and the questions card.
 
 The screen only shows a `WeekView` and emits what the owner asked for; `ui/week_flow.py`
 does the work. The Carried over card and "Picked by tea" arrive in M9.

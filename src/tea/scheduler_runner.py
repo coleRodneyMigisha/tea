@@ -1,4 +1,4 @@
-"""The Qt half of the scheduler (ARCHITECTURE 4): run `evaluate` and carry out its actions.
+"""The Qt half of the scheduler: run `evaluate` and carry out its actions.
 
 `Executor` loads state, evaluates and applies actions against the database, the notifier
 and the UI hooks; it has no timers, so tests drive it directly. `SchedulerRunner` calls it

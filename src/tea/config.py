@@ -12,20 +12,20 @@ import platformdirs
 
 APP_NAME = "tea"
 
-# Attachments (DECISIONS D4)
+# Attachments
 MAX_ATTACHMENT_BYTES = 50 * 1024 * 1024
 MAX_ATTACHMENTS_PER_BLOG = 20
-# Smaller copies finish too fast for a progress bar to mean anything (UI_DESIGN 3.2).
+# Smaller copies finish too fast for a progress bar to mean anything.
 SHOW_COPY_PROGRESS_BYTES = 8 * 1024 * 1024
 
-# Scheduling (SPEC 4, 4.3)
+# Scheduling
 REMINDER_PAUSE = timedelta(hours=2)
 CATCH_UP_WINDOW = timedelta(days=7)
 
-# Threading (ARCHITECTURE 3)
+# Threading
 PARSE_IN_WORKER_BYTES = 200 * 1024
 
-# Logging (ARCHITECTURE 10)
+# Logging
 LOG_MAX_BYTES = 1024 * 1024
 LOG_BACKUPS = 3
 
@@ -51,7 +51,7 @@ def state_dir() -> Path:
 
 
 def runtime_dir() -> Path:
-    """Lock file and local socket for single instance (ARCHITECTURE 1)."""
+    """Lock file and local socket for single instance."""
     return _dir("TEA_RUNTIME_DIR", platformdirs.user_runtime_path(APP_NAME))
 
 

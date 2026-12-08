@@ -1,4 +1,4 @@
-"""Hand-drawn icons (UI_DESIGN section 7)."""
+"""Hand-drawn icons."""
 
 import re
 

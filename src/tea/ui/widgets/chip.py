@@ -1,4 +1,4 @@
-"""Status chip (UI_DESIGN 6): a pill with caption text and an icon, styled by its `state`.
+"""Status chip: a pill with caption text and an icon, styled by its `state`.
 
 Principle 3 asks for text plus color plus an icon. The icon is painted in the chip's own text
 color (whatever the QSS state rule gives it), so the QSS stays the one place for chip colors.
@@ -10,7 +10,7 @@ from PySide6.QtWidgets import QLabel, QSizePolicy
 
 from tea.ui.theme import Theme
 
-# Owner's mapping (2026-11-12, DEVIATIONS M6): state -> icon in assets/icons/.
+# Owner's mapping (2026-11-12): state -> icon in assets/icons/.
 CHIP_ICONS = {
     "scoping": "edit",
     "prompt": "clock",
@@ -21,7 +21,7 @@ CHIP_ICONS = {
     "pick": "week",
     "failed": "cross",
     "not_listed": "weak",
-    "version": "drafts",  # version kind in the draft view's picker (M7, DEVIATIONS)
+    "version": "drafts",  # version kind in the draft view's picker
 }
 
 

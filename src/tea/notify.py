@@ -1,10 +1,10 @@
-"""Desktop notifications with an action button, tray fallback and coalescing (ARCHITECTURE 8).
+"""Desktop notifications with an action button, tray fallback and coalescing.
 
-`Notifier` holds the rules: copy from UI_DESIGN 5, one notification id per hand-off so
+`Notifier` holds the rules: the wording, one notification id per hand-off so
 reminders replace rather than stack, and "Two prompts are ready" when a second prompt is
 ready within 5 minutes of the first. `DBusBackend` talks to org.freedesktop.Notifications.
 
-PySide6 cannot marshal the `uint32` that `Notify` takes (see DEVIATIONS), so the call is
+PySide6 cannot marshal the `uint32` that `Notify` takes, so the call is
 sent with `gdbus call` in a QProcess, which types the arguments from the server's
 introspection. `ActionInvoked` comes back over QtDBus. The GUI thread never waits on it.
 """
@@ -50,7 +50,7 @@ class _Slot:
 
 @dataclass
 class _Group:
-    """Prompts announced together (UI_DESIGN 5: "Two prompts are ready")."""
+    """Prompts announced together."""
 
     at: datetime
     slot: str

@@ -22,7 +22,7 @@ followed by the prompt text. `tea.handoff.prompts` renders `{{variables}}`, rais
 2. **XML tags for every input**, so Claude never confuses data with instructions. The prompt says text inside tags is data.
 3. **Say why** next to each important rule.
 4. **Pair prohibitions with the alternative.**
-5. **A fixed reply format** (`docs/PASTE_FORMAT.md`) so tea can parse the reply. The format is stated last, with one short example.
+5. **A fixed reply format** so tea can parse the reply. The format is stated last, with one short example.
 6. **Work in the chat, answer in the tags.** The prompt tells Claude to do its research and checking first and to put only the final result in the tagged sections, because everything outside the tags is discarded.
 7. **Honest about limits.** If Claude cannot search the web or open a file, it must say so in `<flags>` instead of guessing.
 

@@ -1,4 +1,4 @@
-"""Dropzone (UI_DESIGN 3.2): drop or choose files, limits, leave out, remove, progress."""
+"""Dropzone: drop or choose files, limits, leave out, remove, progress."""
 
 from pathlib import Path
 

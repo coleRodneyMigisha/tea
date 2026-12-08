@@ -1,4 +1,4 @@
-"""Theme rendering from tokens (UI_DESIGN, M3)."""
+"""Theme rendering from tokens."""
 
 import json
 import logging
@@ -201,7 +201,7 @@ def test_button_variants_keep_a_focus_ring(tmp_path: Path) -> None:
         assert "border: 2px solid" in rule, variant
 
 
-# GNOME text scaling (UI_DESIGN 9, M10 note): Wayland Qt reports 96 dpi whatever the setting.
+# GNOME text scaling: Wayland Qt reports 96 dpi whatever the setting.
 
 
 @pytest.mark.parametrize(

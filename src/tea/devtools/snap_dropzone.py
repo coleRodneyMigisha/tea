@@ -1,4 +1,4 @@
-"""Snapshot states for the attachment dropzone (UI_DESIGN 3.2), drawn inside a form panel.
+"""Snapshot states for the attachment dropzone, drawn inside a form panel.
 
 Qt is imported inside the builders, so `snap` can set QT_QPA_PLATFORM before Qt loads.
 """

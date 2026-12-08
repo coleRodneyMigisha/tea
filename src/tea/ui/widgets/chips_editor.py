@@ -1,4 +1,4 @@
-"""Interests editor (UI_DESIGN 3.4): removable chips and an entry line.
+"""Interests editor: removable chips and an entry line.
 
 Enter adds what is typed. A click on a chip removes it. The editor never saves: it emits
 `changed` with the new list and the screen decides.

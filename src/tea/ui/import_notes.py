@@ -1,4 +1,4 @@
-"""Parse warnings and Claude's flags in plain words (UI_DESIGN 8), and the recovery each needs.
+"""Parse warnings and Claude's flags in plain words, and the recovery each needs.
 
 The hand-off dialog's summary and the Check before posting drawer both use this.
 """

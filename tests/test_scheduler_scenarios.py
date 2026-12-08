@@ -1,4 +1,4 @@
-"""The 22 required scheduler scenarios (docs/TESTING.md section 2), against FakeClock.
+"""The 22 required scheduler scenarios, against FakeClock.
 
 Defaults: focus Monday 09:00, pick mode Thursday 09:00, prompt Friday 18:00, reminder pause
 2 hours, carry-over 1 week. WEEK is Monday 9 November 2026 (Africa/Kampala, no DST).

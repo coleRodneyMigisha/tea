@@ -1,4 +1,4 @@
-"""Login questions (SPEC 6, ARCHITECTURE 4 `login_questions`).
+"""Login questions.
 
 At most one login session per app start, none during the pause after a dismissal, and a
 Later or a 90-second timeout counts as dismissed. "Answer questions now" (tray or
